@@ -1,0 +1,119 @@
+# Build and deployment defaults
+/bin/
+/obj/
+/.vs/
+.vscode/
+*.user
+*.suo
+*.sln.iml
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options
+.vs/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Rider
+.idea/
+*.sln.iml
+*.sh
+
+# Test Results
+TestResults/
+coverage/
+*.trx
+*.coverage
+
+# Local user-specific files
+appsettings.local.json
+*.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.idea/
+*.iws
+*.iml
+.vscode/
+.vscode-test/
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Project specific
+publish/
+artifacts/
+dist/
+
+# Blueprint files (user-created)
+*.blueprint.backup
+*.verse.bak
+
+# Verse digest cache
+.digest-cache/
+
+# Windows
+.windows-build-tools
+
+# macOS
+.macOS-build-tools
+
+# Linux
+.linux-build-tools
+
+# Documentation
+docs/_build/
+docs/.build/
+
+# Logs
+*.log
+logs/
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+
+# Certificates (never commit)
+*.pfx
+*.pem
+*.key
+secrets/
+
+# Environment files
+.env
+.env.local
+.env.*.local
